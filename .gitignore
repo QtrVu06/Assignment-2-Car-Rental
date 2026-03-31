@@ -1,0 +1,21 @@
+# Gradle files
+.gradle/
+/build/
+
+# Local configuration files (MÁY NÀO DÙNG SDK MÁY ĐÓ)
+local.properties
+
+# Android Studio / IntelliJ files
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+*.iml
+.DS_Store
+
+# Captures and External Builds
+/captures/
+.externalNativeBuild/
+.cxx/
